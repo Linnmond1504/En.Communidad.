@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnCommunidad - Marketing digital</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/servicios.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/faq.css">
+    <link rel="stylesheet" href="css/cta.css">
+    <link rel="stylesheet" href="css/footer.css">
+    
+    <!-- External Libraries -->
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <!-- ===== HEADER - NAVEGACION ===== -->
+    <header class="header" id="header">
+        <a href="" class="logo">EnCommunidad</a>
+
+        <nav class="navbar">
+            <a href="#home">Inicio</a>
+            <a href="#about">Sobre Nosotros</a>
+            <a href="#services">Servicios</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+
+        <div class="redes-sociales">
+            <a class="y" href="#"><i class='bxl bx-youtube'></i></a>
+            <a class="in" href="#"><i class='bxl bx-instagram-alt'></i></a>
+            <a class="f" href="#"><i class='bxl bx-facebook-circle'></i></a>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION - HOME ===== -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>En.Communidad</h1>
+            <h3>Impulsando negocios en el mundo digital</h3>
+            <a href="#services" class="btn">conoce mas</a>
+        </div>
+
+        <div class="home-img">
+            <div class="circle"></div>
+        </div>
+        <div class="circle2"></div>
+        <div class="circle3"></div>
+        <div class="circle4"></div>
+    </section>
+
+    <!-- ===== SERVICIOS SECTION ===== -->
+    <section class="servicios" id="services">
+        <h2>Nuestros Servicios</h2>
+        <div class="cards-container">
+            <!-- Card 1: Contenido -->
+            <div class="card card-contenido">
+                <div class="icono">📱</div>
+                <h3>Contenido para Redes Sociales</h3>
+                <p>Diseñamos y planificamos contenido creativo para que tu marca destaque en Instagram, Facebook y más.</p>
+                <button onclick="abrirModal('contenido')">Ver más</button>
+            </div>
+
+            <!-- Card 2: Gestión -->
+            <div class="card card-gestion">
+                <div class="icono">📊</div>
+                <h3>Gestión Publicitaria</h3>
+                <p>Administramos tus campañas en redes sociales y Google Ads para obtener los mejores resultados.</p>
+                <button onclick="abrirModal('gestion')">Ver más</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MODALES DE SERVICIOS ===== -->
+    <!-- Modal Contenido -->
+    <div id="modal-contenido" class="modal">
+        <div class="modal-content">
+            <div class="modal-header contenido">
+                <span class="close" onclick="cerrarModal('contenido')">&times;</span>
+                <div class="modal-icon">📱</div>
+                <h2 class="modal-title">Contenido para Redes Sociales</h2>
+                <div class="modal-price">Plan Básico desde $300,000/mes</div>
+            </div>
+            <div class="modal-body">
+                <p class="modal-description">
+                    A través de la publicación constante de contenidos interesantes y entretenidos para tu potencial cliente atraemos, retenemos y gestionamos a diario una comunidad interesada en tu marca. Adaptá tu oferta al lenguaje propio de las redes sociales y crecé en comunidad, interacción y reconocimiento.
+                </p>
+                <ul class="features-list">
+                    <li>Calendario estratégico de contenidos</li>
+                    <li>Jornadas de filmación de producto o servicio en locación</li>
+                    <li>Diseño, edición y textos de contenidos</li>
+                    <li>Publicación frecuente y variación de formatos</li>
+                </ul>
+                <button class="cotizar-btn" onclick="cotizarWhatsApp('redes')">
+                    📱 Cotizar via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Gestión -->
+    <div id="modal-gestion" class="modal">
+        <div class="modal-content">
+            <div class="modal-header gestion">
+                <span class="close" onclick="cerrarModal('gestion')">&times;</span>
+                <div class="modal-icon">📊</div>
+                <h2 class="modal-title">Gestión Publicitaria</h2>
+                <div class="modal-price">Plan Básico desde $150,000/mes</div>
+            </div>
+            <div class="modal-body">
+                <p class="modal-description">
+                    A través de la creación de campañas publicitarias potenciamos la difusión de tu marca, nutrimos tu base de datos y generamos demanda para el objetivo propio de tu negocio: difusión de contenidos, aumento de seguidores, tráfico a tu sitio web, generación de leads - conversaciones, ventas automatizadas para tienda online y más.
+                </p>
+                <ul class="features-list">
+                    <li>Estrategia publicitaria personalizada</li>
+                    <li>Diseño, edición y textos de creativos</li>
+                    <li>Creación de campañas y monitoreo diario</li>
+                    <li>Informes preliminares y optimizaciones en tiempo real</li>
+                </ul>
+                <button class="cotizar-btn" onclick="cotizarWhatsApp('ads')">
+                    📱 Cotizar via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== ABOUT SECTION - QUIENES SOMOS ===== -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="image-container">
+                <!-- Placeholder para imagen -->
+                <div class="image-placeholder">
+                    Tu imagen PNG aquí<br>
+                    <small>(400x500px)</small>
+                </div>
+            </div>
+            
+            <div class="content-container">
+                <h2 class="title-quienes-somos">Quiénes Somos</h2>
+                <p class="description">
+                    En.Communidad nació como un espacio para potenciar negocios establecidos, ofreciendo soluciones personalizadas y adaptadas a los recursos y necesidades propias de cada empresa.
+
+ Estableciendo una hoja de ruta en conjunto, proyectada a partir de objetivos a corto, mediano y largo plazo, buscamos funcionar como un aliado estratégico en el desarrollo y expansión del proyecto que llega a nuestras manos.
+                </p>
+                <button class="cta-button" onclick="iniciarConversacion()">
+                    Conversemos
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PORTFOLIO SECTION ===== -->
+    <section class="portfolio">
+        <section class="portfolio-section">
+            <div class="container-portfolio">
+                <div class="portfolio-header">
+                    <h2 class="portfolio-title">Nuestro Portfolio</h2>
+                    <p class="portfolio-description">
+                        Descubre cómo hemos transformado la presencia digital de nuestros clientes. 
+                        Cada proyecto representa una historia de éxito, innovación y resultados excepcionales 
+                        que demuestran nuestro compromiso con la excelencia en marketing digital.
+                    </p>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <div class="portfolio-card">
+                        <div class="logo-container-portfolio">
+                            <div class="logo-portfolio">T</div>
+                        </div>
+                        <h3 class="company-name-portfolio">Fabricante y Distribuidor de Productos de Limpieza.</h3>
+                    </div>
+                    
+                    <div class="portfolio-card">
+                        <div class="logo-container-portfolio">
+                            <div class="logo-portfolio">G</div>
+                        </div>
+                        <h3 class="company-name-portfolio">Fabricantes y Colocadores de Cortinas Metálicas.</h3>
+                    </div>
+                    
+                    <div class="portfolio-card">
+                        <div class="logo-container-portfolio">
+                            <div class="logo-portfolio">U</div>
+                        </div>
+                        <h3 class="company-name-portfolio">Distribuidores de Aberturas para Motorhomes.</h3>
+                    </div>
+                    
+                    <div class="portfolio-card">
+                        <div class="logo-container-portfolio">
+                            <div class="logo-portfolio">F</div>
+                        </div>
+                        <h3 class="company-name-portfolio">Servicios Profesionales</h3>
+                    </div>
+                    
+                    <div class="portfolio-card">
+                        <div class="logo-container-portfolio">
+                            <div class="logo-portfolio">W</div>
+                        </div>
+                        <h3 class="company-name-portfolio">Locales Comerciales.</h3>
+                    </div>
+                    
+                    <div class="portfolio-card">
+                        <div class="logo-container-portfolio">
+                            <div class="logo-portfolio">I</div>
+                        </div>
+                        <h3 class="company-name-portfolio">Servicios Personales.</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- ===== FAQ SECTION - PREGUNTAS FRECUENTES ===== -->
+    <section class="faq-section">
+        <div class="faq-container">
+            <h2 class="faq-title">Preguntas Frecuentes</h2>
+            <p class="faq-subtitle">Resolvemos las dudas más comunes sobre nuestros servicios</p>
+            
+            <div class="faq-container">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Qué requisitos debo cumplir para poder realizar publicidad online?</h3>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Para poder realizar campañas publicitarias en Meta (Facebook, Instagram y Whatsapp) es obligatorio contar con una FanPage, cuenta de Instagram y/o sitio web. También debe contar con tarjeta de crédito y/o débito VISA / MASTER / AMERICAN habilitada para el pago en dólares.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Cómo es el pago a META? ¿Es posible evitar los impuestos?</h3>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Los resultados varían según el servicio y la estrategia. En publicidad digital puedes ver resultados en 1-2 semanas, mientras que SEO y posicionamiento orgánico pueden tomar de 3-6 meses para mostrar resultados significativos.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Qué plazos mínimos y máximos tienen cada servicio?</h3>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, trabajamos con startups, pequeñas empresas, medianas empresas y grandes corporaciones. Adaptamos nuestras estrategias y presupuestos a las necesidades específicas de cada cliente.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Es posible realizar un sitio web para cualquier tipo de proyecto?</h3>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Utilizamos métricas específicas según los objetivos: ROI, conversiones, tráfico web, engagement, leads generados, ventas y posicionamiento. Proporcionamos reportes detallados mensuales con análisis de resultados.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿El valor por sitio web es el mismo si ya cuento con Hosting y Dominio?</h3>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutamente. Cada cliente recibe una estrategia personalizada basada en su industria, objetivos, presupuesto y audiencia objetivo. También ofrecemos consultoría estratégica para empresas que necesitan orientación específica.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-container">
+                <h3 class="cta-text">¿No encontraste tu respuesta?</h3>
+                <button class="whatsapp-button" onclick="abrirWhatsApp()">
+                    <div class="whatsapp-icon">📱</div>
+                    Háblanos al WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION - TRABAJEMOS JUNTOS ===== -->
+    <section class="cta-container2" id="contact">
+        <section class="trabajo-section">
+            <div class="trabajo-overlay"></div>
+            <div class="trabajo-elementos"></div>
+            <div class="trabajo-content">
+                <div class="empresa-logo">LOGO</div>
+                <h2 class="trabajo-title">Trabajemos juntos.</h2>
+                <button class="contacto-btn" onclick="abrirWhatsApp()">CONTÁCTANOS</button>
+            </div>
+        </section>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="decorative-elementss"></div>
+        
+        <div class="footer-grid">
+            <!-- Sección de Marca -->
+            <div class="brand-section">
+                <div class="brand-header">
+                    <div class="logo-footer" id="logo-footer">EC</div>
+                    <h2 class="company-name">EN.COMMUNIDAD</h2>
+                </div>
+                
+                <p class="description-footer">
+                    Transformamos tu presencia digital con estrategias de marketing innovadoras y contenido que conecta con tu audiencia. Llevamos tu marca al siguiente nivel. un aliado estratégico en el desarrollo y expansión de tu proyecto en el mundo digital.
+                </p>
+                
+                <div class="social-section">
+                    <h4>SEGUINOS!</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon facebook"><i class='bxl bx-facebook-circle'></i></a>
+                        <a href="#" class="social-icon instagram"><i class='bxl bx-instagram-alt'></i></a>
+                        <a href="#" class="social-icon youtube"><i class='bxl  bx-youtube'  ></i> </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección de Contacto -->
+            <div class="contact-section">
+                <h3 class="section-title">CONTACTO</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <span class="contact-text">en.communidad@gmail.com</span>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <span class="contact-text">Buenos Aires, Argentina</span>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <span class="contact-text">+54 (11) 4416-4921</span>
+                </div>
+            </div>
+
+            <!-- Sección de Servicios -->
+            <div class="services-section">
+                <h3 class="section-title">SERVICIOS</h3>
+                
+                <div class="service-item">
+                    <div class="service-icon">📊</div>
+                    <span class="service-text">Gestión Publicitaria</span>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">✨</div>
+                    <span class="service-text">Creación de Contenido</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BOTÓN SCROLL TO TOP ===== -->
+    <button id="scrollToTop" class="scroll-to-top" onclick="scrollToTop()">
+        <i class='bx bx-up-arrow-alt'></i>
+    </button>
+
+    <!-- ===== JAVASCRIPT FILES ===== -->
+    <script src="js/scroll-effects.js"></script>
+    <script src="js/modals.js"></script>
+    <script src="js/faq.js"></script>
+    <script src="js/whatsapp.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

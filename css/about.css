@@ -1,0 +1,281 @@
+/* ===== ABOUT SECTION - QUIÉNES SOMOS ===== */
+
+.about-section {
+    background: linear-gradient(135deg, #b2c5e5 0%, #9bb7dd 50%, #84a9d5 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 80px var(--spacing-lg);
+    position: relative;
+    overflow: hidden;
+}
+
+/* ===== ELEMENTOS DECORATIVOS DE FONDO ===== */
+.about-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 6s ease-in-out infinite;
+}
+
+.about-section::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 8s ease-in-out infinite reverse;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.about-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 170px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+/* ===== CONTENEDOR DE IMAGEN ===== */
+.image-container {
+    position: relative;
+    animation: slideInLeft 1s ease-out;
+}
+
+.person-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: var(--radius-xl);
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.1),
+        0 0 0 1px rgba(255, 255, 255, 0.2);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+    background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+    padding: 2px;
+}
+
+/* ===== PLACEHOLDER PARA IMAGEN ===== */
+.image-placeholder {
+    width: 100%;
+    max-width: 400px;
+    height: 500px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-white);
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.1),
+        0 0 0 1px rgba(255, 255, 255, 0.2);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.image-container:hover .image-placeholder,
+.image-container:hover .person-image {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 
+        0 30px 60px rgba(0, 0, 0, 0.15),
+        0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+
+/* ===== CONTENEDOR DE CONTENIDO ===== */
+.content-container {
+    animation: slideInRight 1s ease-out;
+}
+
+.title-quienes-somos {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: var(--spacing-xl);
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    font-family: var(--font-secondary);
+}
+
+.title-quienes-somos::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #f2e4ac 0%, #ffcc00 100%);
+    border-radius: 2px;
+    animation: expandWidth 1.5s ease-out 0.5s both;
+}
+
+.description {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: #000000;
+    margin-bottom: var(--spacing-xxl);
+    animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+/* ===== BOTÓN CTA ===== */
+.cta-button {
+    background: linear-gradient(135deg, #fde47f 0%, #facd1b 100%);
+    color: var(--text-primary);
+    padding: 18px 40px;
+    border: #facd1b 2px solid;
+    border-radius: var(--radius-full);
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 1s ease-out 0.6s both;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cta-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left var(--transition-slow);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px #facd1bb0;
+    background: transparent;
+    color: #ffcc00;
+}
+
+.cta-button:hover::before {
+    left: 100%;
+}
+
+.cta-button:active {
+    transform: translateY(-1px);
+}
+
+/* ===== ANIMACIONES ESPECÍFICAS ===== */
+@keyframes expandWidth {
+    from {
+        width: 0;
+    }
+    to {
+        width: 80px;
+    }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+    .about-section {
+        padding: 60px var(--spacing-md);
+    }
+    
+    .about-section .container {
+        gap: 60px;
+    }
+    
+    .title-quienes-somos {
+        font-size: 3rem;
+    }
+    
+    .description {
+        font-size: 1.2rem;
+    }
+    
+    .image-placeholder {
+        max-width: 350px;
+        height: 450px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 50px var(--spacing-sm);
+        min-height: auto;
+    }
+    
+    .about-section .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .title-quienes-somos {
+        font-size: 2.5rem;
+    }
+
+    .description {
+        font-size: 1.1rem;
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    .image-placeholder {
+        max-width: 300px;
+        height: 400px;
+        margin: 0 auto;
+    }
+    
+    .cta-button {
+        padding: 15px 35px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-section {
+        padding: 40px var(--spacing-sm);
+    }
+    
+    .title-quienes-somos {
+        font-size: 2rem;
+    }
+
+    .description {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .cta-button {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    
+    .image-placeholder {
+        max-width: 280px;
+        height: 350px;
+        font-size: 1rem;
+    }
+    
+    .about-section::before {
+        width: 400px;
+        height: 400px;
+    }
+    
+    .about-section::after {
+        width: 300px;
+        height: 300px;
+    }
+}

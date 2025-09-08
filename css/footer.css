@@ -56,7 +56,7 @@
 .logo-footer {
     width: 60px;
     height: 60px;
-    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    background: transparent;
     border-radius: 15px;
     display: flex;
     align-items: center;
@@ -73,6 +73,19 @@
     transform: scale(1.1);
     box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
 }
+
+
+.logo-footer img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    border-radius: 50%;
+    z-index: 1;
+    position: relative;
+    left: 1px;
+}
+
+
 
 /* Animación especial del logo */
 @keyframes logoHover {

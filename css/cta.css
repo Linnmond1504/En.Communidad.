@@ -1,5 +1,5 @@
 /* ================================================
-   CTA SECTION - "Trabajemos Juntos" con parallax
+   CTA SECTION - "Trabajemos Juntos" 
    ================================================ */
 
 .cta-container2 {
@@ -10,16 +10,18 @@
 .trabajo-section {
     position: relative;
     min-height: 550px;
-    /* Imagen de fondo - puedes cambiarla por tu imagen */
-    background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');
+    
+    /* CORREGIDO: Cambiar la URL por la ruta local */
+    background-image: url('../Images/contactanos.jpeg');
     background-size: cover;
     background-position: center;
-    background-attachment: scroll; /* Cambia a fixed para efecto parallax en desktop */
+    background-attachment: scroll; 
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
     z-index: 1;
+    
 }
 
 /* Overlay de color */
@@ -89,6 +91,17 @@
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
     background: linear-gradient(45deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 1));
 }
+
+
+.empresa-logo img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+    border-radius: 50%;
+    z-index: 1;
+    position: relative;
+}
+
 
 /* Título principal */
 .trabajo-title {

@@ -123,6 +123,7 @@ function cotizarWhatsApp(servicio) {
     
     // Mensajes personalizados según el servicio
     const mensajes = {
+        'asesoria': 'Hola! Me interesa el servicio de asesoria. Me gustaría recibir más información sobre el plan básico de $300,000/mes. ¡Gracias!',
         'redes': 'Hola! Me interesa el servicio de Contenido para Redes Sociales. Me gustaría recibir más información sobre el plan básico de $300,000/mes. ¡Gracias!',
         'ads': 'Hola! Me interesa el servicio de Gestión Publicitaria (Meta Ads). Me gustaría recibir más información sobre el plan básico de $150,000/mes. ¡Gracias!'
     };

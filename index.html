@@ -5,8 +5,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EnCommunidad - Marketing digital</title>
+    <link rel="icon" type="image/x-icon" href="Images/Logo.png">
     
-    <!-- CSS Files -->
+    <!-- Archivos CSS -->
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/home.css">
@@ -17,7 +18,7 @@
     <link rel="stylesheet" href="css/cta.css">
     <link rel="stylesheet" href="css/footer.css">
     
-    <!-- External Libraries -->
+    <!-- Libreria Externa -->
     <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
 </head>
 
@@ -34,7 +35,6 @@
         </nav>
 
         <div class="redes-sociales">
-            <a class="y" href="#"><i class='bxl bx-youtube'></i></a>
             <a class="in" href="#"><i class='bxl bx-instagram-alt'></i></a>
             <a class="f" href="#"><i class='bxl bx-facebook-circle'></i></a>
         </div>
@@ -61,24 +61,61 @@
         <h2>Nuestros Servicios</h2>
         <div class="cards-container">
             <!-- Card 1: Contenido -->
+             <div class="card card-asesoria">
+                <div class="icono">💼</div>
+                <h3>Asesoria Personalizada</h3>
+                <p>Analizamos la comunicacion digital de tu negocio y Diseñamos un plan de accion para optimizar tus recursos y multiplicar tus resultados.</p>
+                <button onclick="abrirModal('asesoria')">Ver más</button>
+            </div>
+
+            <!-- Card 2: Contenido -->
             <div class="card card-contenido">
                 <div class="icono">📱</div>
                 <h3>Contenido para Redes Sociales</h3>
-                <p>Diseñamos y planificamos contenido creativo para que tu marca destaque en Instagram, Facebook y más.</p>
+                <p>Diseñamos y planificamos contenido creativo para que tu marca destaque en Instagram y Facebook.</p>
+                <br>
                 <button onclick="abrirModal('contenido')">Ver más</button>
             </div>
 
-            <!-- Card 2: Gestión -->
+            <!-- Card 3: Gestión -->
             <div class="card card-gestion">
                 <div class="icono">📊</div>
-                <h3>Gestión Publicitaria</h3>
+                <h3>Gestión <br> Publicitaria</h3>
                 <p>Administramos tus campañas en redes sociales y Google Ads para obtener los mejores resultados.</p>
+                <br>
                 <button onclick="abrirModal('gestion')">Ver más</button>
             </div>
         </div>
     </section>
 
     <!-- ===== MODALES DE SERVICIOS ===== -->
+    <!-- Modal asesoria -->
+    <div id="modal-asesoria" class="modal">
+        <div class="modal-content">
+            <div class="modal-header asesoria">
+                <span class="close" onclick="cerrarModal('asesoria')">&times;</span>
+                <div class="modal-icon">📱</div>
+                <h2 class="modal-title">Asesoria Personalizada</h2>
+                <div class="modal-price">Encuentro Virtual 60 minutos - ARS $20.000 </div>
+            </div>
+            <div class="modal-body">
+                <p class="modal-description">
+                    Luego de análisis previo sobre el contenido, la forma y la experiencia del usuario en tus canales digitales, nos encontramos por una hora vía Google Meet para conversar sobre qué modificar/mejorar/crear/eliminar para que optimizar de la mejor manera tus recursos y alcanzar tus objetivos comerciales. 
+                </p>
+                <ul class="features-list">
+                    <li>Análisis de redes sociales (perfil, contenido, formatos y métricas) </li>
+                    <li>Análisis de sitios web complementarios</li>
+                    <li> Encuentro virtual - 60 minutos</li>
+                    <li>Propuesta de recomendaciones y plan de acción.</li>
+                </ul>
+                <button class="cotizar-btn" onclick="cotizarWhatsApp('asesoria')">
+                    📱 Cotizar via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+
     <!-- Modal Contenido -->
     <div id="modal-contenido" class="modal">
         <div class="modal-content">
@@ -86,7 +123,7 @@
                 <span class="close" onclick="cerrarModal('contenido')">&times;</span>
                 <div class="modal-icon">📱</div>
                 <h2 class="modal-title">Contenido para Redes Sociales</h2>
-                <div class="modal-price">Plan Básico desde $300,000/mes</div>
+                <div class="modal-price">Planes desde $230.000/mes</div>
             </div>
             <div class="modal-body">
                 <p class="modal-description">
@@ -95,8 +132,8 @@
                 <ul class="features-list">
                     <li>Calendario estratégico de contenidos</li>
                     <li>Jornadas de filmación de producto o servicio en locación</li>
-                    <li>Diseño, edición y textos de contenidos</li>
-                    <li>Publicación frecuente y variación de formatos</li>
+                    <li>Diseño y publicación de placas y textos</li>
+                    <li>Edición y publicación de video reels.</li>
                 </ul>
                 <button class="cotizar-btn" onclick="cotizarWhatsApp('redes')">
                     📱 Cotizar via WhatsApp
@@ -112,7 +149,7 @@
                 <span class="close" onclick="cerrarModal('gestion')">&times;</span>
                 <div class="modal-icon">📊</div>
                 <h2 class="modal-title">Gestión Publicitaria</h2>
-                <div class="modal-price">Plan Básico desde $150,000/mes</div>
+                <div class="modal-price">Planes desde $200,000/mes</div>
             </div>
             <div class="modal-body">
                 <p class="modal-description">
@@ -135,12 +172,9 @@
     <section class="about-section" id="about">
         <div class="container">
             <div class="image-container">
-                <!-- Placeholder para imagen -->
-                <div class="image-placeholder">
-                    Tu imagen PNG aquí<br>
-                    <small>(400x500px)</small>
-                </div>
-            </div>
+    <div class="image-placeholder" style="background-image: url('Images/quienes_somos2.jpeg'); background-size: cover; background-position: center;">
+    </div>
+</div>
             
             <div class="content-container">
                 <h2 class="title-quienes-somos">Quiénes Somos</h2>
@@ -162,54 +196,50 @@
             <div class="container-portfolio">
                 <div class="portfolio-header">
                     <h2 class="portfolio-title">Nuestro Portfolio</h2>
-                    <p class="portfolio-description">
-                        Descubre cómo hemos transformado la presencia digital de nuestros clientes. 
-                        Cada proyecto representa una historia de éxito, innovación y resultados excepcionales 
-                        que demuestran nuestro compromiso con la excelencia en marketing digital.
-                    </p>
+                    
                 </div>
                 
                 <div class="portfolio-grid">
                     <div class="portfolio-card">
-                        <div class="logo-container-portfolio">
-                            <div class="logo-portfolio">T</div>
+                        <div class="image-container-portfolio">
+                            <img src="Images/gama-portfolio.jpeg" alt="Nombre de la empresa" class="portfolio-image">
                         </div>
                         <h3 class="company-name-portfolio">Fabricante y Distribuidor de Productos de Limpieza.</h3>
                     </div>
                     
                     <div class="portfolio-card">
-                        <div class="logo-container-portfolio">
-                            <div class="logo-portfolio">G</div>
+                        <div class="image-container-portfolio">
+                            <img src="Images/todoventanas-portofolio.jpeg" alt="Nombre de la empresa" class="portfolio-image">
                         </div>
-                        <h3 class="company-name-portfolio">Fabricantes y Colocadores de Cortinas Metálicas.</h3>
+                        <h3 class="company-name-portfolio">Fabricante y Distribuidor de Productos de Limpieza.</h3>
                     </div>
                     
                     <div class="portfolio-card">
-                        <div class="logo-container-portfolio">
-                            <div class="logo-portfolio">U</div>
+                        <div class="image-container-portfolio">
+                            <img src="Images/fdl_limpieza-portfolio.jpeg" alt="Nombre de la empresa" class="portfolio-image">
                         </div>
-                        <h3 class="company-name-portfolio">Distribuidores de Aberturas para Motorhomes.</h3>
+                        <h3 class="company-name-portfolio">Fabricante y Distribuidor de Productos de Limpieza.</h3>
                     </div>
                     
                     <div class="portfolio-card">
-                        <div class="logo-container-portfolio">
-                            <div class="logo-portfolio">F</div>
+                        <div class="image-container-portfolio">
+                            <img src="Images/escuela-portfolio.jpeg" alt="Nombre de la empresa" class="portfolio-image">
                         </div>
-                        <h3 class="company-name-portfolio">Servicios Profesionales</h3>
+                        <h3 class="company-name-portfolio">Fabricante y Distribuidor de Productos de Limpieza.</h3>
                     </div>
                     
                     <div class="portfolio-card">
-                        <div class="logo-container-portfolio">
-                            <div class="logo-portfolio">W</div>
+                        <div class="image-container-portfolio">
+                            <img src="Images/cortinasmetalicas-portofolio.jpeg" alt="Nombre de la empresa" class="portfolio-image">
                         </div>
-                        <h3 class="company-name-portfolio">Locales Comerciales.</h3>
+                        <h3 class="company-name-portfolio">Fabricante y Distribuidor de Productos de Limpieza.</h3>
                     </div>
                     
                     <div class="portfolio-card">
-                        <div class="logo-container-portfolio">
-                            <div class="logo-portfolio">I</div>
+                        <div class="image-container-portfolio">
+                            <img src="Images/la_pirinaica-portfolio.jpeg" alt="Nombre de la empresa" class="portfolio-image">
                         </div>
-                        <h3 class="company-name-portfolio">Servicios Personales.</h3>
+                        <h3 class="company-name-portfolio">Fabricante y Distribuidor de Productos de Limpieza.</h3>
                     </div>
                 </div>
             </div>
@@ -226,57 +256,92 @@
                 <!-- FAQ Item 1 -->
                 <div class="faq-item">
                     <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>¿Qué requisitos debo cumplir para poder realizar publicidad online?</h3>
+                        <h3>¿Qué incluye el servicio de Community Management?</h3>
                         <div class="faq-icon"></div>
                     </div>
                     <div class="faq-answer">
-                        <p>Para poder realizar campañas publicitarias en Meta (Facebook, Instagram y Whatsapp) es obligatorio contar con una FanPage, cuenta de Instagram y/o sitio web. También debe contar con tarjeta de crédito y/o débito VISA / MASTER / AMERICAN habilitada para el pago en dólares.</p>
+                        <p>Nuestro servicio incluye la gestión integral de tus redes sociales, desde la planificación y creación de contenido hasta la publicación, interacción con tu comunidad, análisis de métricas y optimización continua para que tu marca mantenga una presencia activa y profesional.</p>
                     </div>
                 </div>
 
                 <!-- FAQ Item 2 -->
                 <div class="faq-item">
                     <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>¿Cómo es el pago a META? ¿Es posible evitar los impuestos?</h3>
+                        <h3>¿Crean el contenido o debo enviarlo yo?</h3>
                         <div class="faq-icon"></div>
                     </div>
                     <div class="faq-answer">
-                        <p>Los resultados varían según el servicio y la estrategia. En publicidad digital puedes ver resultados en 1-2 semanas, mientras que SEO y posicionamiento orgánico pueden tomar de 3-6 meses para mostrar resultados significativos.</p>
+                        <p>Dependiendo el plan que elijas, el material audiovisual puede ser el provisto por la marca, obtenido de bancos de imágenes o generado en jornadas de filmación en la locación que nos indiques (día y horario a combinar). </p>
                     </div>
                 </div>
 
                 <!-- FAQ Item 3 -->
                 <div class="faq-item">
                     <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>¿Qué plazos mínimos y máximos tienen cada servicio?</h3>
+                        <h3>¿Qué es la publicidad online (Paid Media) y por qué es importante?</h3>
                         <div class="faq-icon"></div>
                     </div>
                     <div class="faq-answer">
-                        <p>Sí, trabajamos con startups, pequeñas empresas, medianas empresas y grandes corporaciones. Adaptamos nuestras estrategias y presupuestos a las necesidades específicas de cada cliente.</p>
+                        <p>El Paid Media es publicidad paga en redes sociales o buscadores que permite llegar a más personas de forma segmentada, mostrando tus anuncios solo a quienes tienen más probabilidades de convertirse en clientes, optimizando así tu inversión.</p>
                     </div>
                 </div>
 
                 <!-- FAQ Item 4 -->
                 <div class="faq-item">
                     <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>¿Es posible realizar un sitio web para cualquier tipo de proyecto?</h3>
+                        <h3>¿Puedo contratar solo publicidad online sin gestión de redes sociales?</h3>
                         <div class="faq-icon"></div>
                     </div>
                     <div class="faq-answer">
-                        <p>Utilizamos métricas específicas según los objetivos: ROI, conversiones, tráfico web, engagement, leads generados, ventas y posicionamiento. Proporcionamos reportes detallados mensuales con análisis de resultados.</p>
+                        <p>Sí, ofrecemos planes independientes. Podemos encargarnos únicamente de tus campañas publicitarias, aunque siempre recomendamos combinarlas con una estrategia orgánica para obtener mejores resultados.</p>
                     </div>
                 </div>
 
                 <!-- FAQ Item 5 -->
                 <div class="faq-item">
                     <div class="faq-question" onclick="toggleFAQ(this)">
-                        <h3>¿El valor por sitio web es el mismo si ya cuento con Hosting y Dominio?</h3>
+                        <h3>¿Qué inversión mínima necesito para campañas publicitarias?</h3>
                         <div class="faq-icon"></div>
                     </div>
                     <div class="faq-answer">
-                        <p>Absolutamente. Cada cliente recibe una estrategia personalizada basada en su industria, objetivos, presupuesto y audiencia objetivo. También ofrecemos consultoría estratégica para empresas que necesitan orientación específica.</p>
+                        <p>No existe un monto fijo, pero recomendamos invertir a partir de USD 100 mensuales para lograr resultados visibles. Nos adaptamos a tu presupuesto y buscamos la mejor estrategia posible para maximizarlo.</p>
                     </div>
                 </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Cuánto tiempo tarda en verse resultados?</h3>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>En publicidad paga, los resultados pueden verse en días o semanas. En estrategias orgánicas, el crecimiento es progresivo y suele notarse en 2 a 3 meses. Combinando ambas, aceleramos el proceso.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 7 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Qué diferencia hay entre su servicio y hacerlo yo mismo?</h3>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nos especializamos en estrategias personalizadas, optimización de campañas, segmentación avanzada y contenido profesional. Esto se traduce en mejor rendimiento, ahorro de tiempo y mayor retorno de inversión para tu negocio.</p>
+                    </div>
+                </div>
+
+
+                <!-- FAQ Item 8 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Cómo puedo empezar a trabajar con ustedes?</h3>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Es muy simple: escribinos por cualquiera de nuestros canales para agendar una reunión inicial y así  entender tu negocio y objetivos. ¡Te presentamos una propuesta personalizada y comenzamos con la planificación del primer mes!</p>
+                    </div>
+                </div>
+
             </div>
 
             <div class="cta-container">
@@ -295,9 +360,12 @@
             <div class="trabajo-overlay"></div>
             <div class="trabajo-elementos"></div>
             <div class="trabajo-content">
-                <div class="empresa-logo">LOGO</div>
+                <div class="empresa-logo">
+                    <img src="Images/Logo.png" alt="Logo de la empresa">
+                </div>
+
                 <h2 class="trabajo-title">Trabajemos juntos.</h2>
-                <button class="contacto-btn" onclick="abrirWhatsApp()">CONTÁCTANOS</button>
+                <button class="contacto-btn" onclick="abrirWhatsApp()">CONTACTANOS</button>
             </div>
         </section>
     </section>
@@ -310,7 +378,7 @@
             <!-- Sección de Marca -->
             <div class="brand-section">
                 <div class="brand-header">
-                    <div class="logo-footer" id="logo-footer">EC</div>
+                    <div class="logo-footer" id="logo-footer"><img src="Images/Logo.png" alt="Logo de la empresa"></div>
                     <h2 class="company-name">EN.COMMUNIDAD</h2>
                 </div>
                 
@@ -323,7 +391,6 @@
                     <div class="social-icons">
                         <a href="#" class="social-icon facebook"><i class='bxl bx-facebook-circle'></i></a>
                         <a href="#" class="social-icon instagram"><i class='bxl bx-instagram-alt'></i></a>
-                        <a href="#" class="social-icon youtube"><i class='bxl  bx-youtube'  ></i> </a>
                     </div>
                 </div>
             </div>
@@ -351,6 +418,11 @@
             <!-- Sección de Servicios -->
             <div class="services-section">
                 <h3 class="section-title">SERVICIOS</h3>
+
+                <div class="service-item">
+                    <div class="service-icon">💼</div>
+                    <span class="service-text">Asesoria Personalizada</span>
+                </div>
                 
                 <div class="service-item">
                     <div class="service-icon">📊</div>
@@ -361,6 +433,8 @@
                     <div class="service-icon">✨</div>
                     <span class="service-text">Creación de Contenido</span>
                 </div>
+
+            
             </div>
         </div>
     </footer>

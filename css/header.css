@@ -92,7 +92,8 @@
     box-shadow: 0.25rem 0.25rem var(--text-primary);
 }
 
-/* Colores específicos para cada red social */
+
+
 .redes-sociales .y:hover {
     background: #b20000;
     border-color: #ca0000;

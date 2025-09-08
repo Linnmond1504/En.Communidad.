@@ -3,7 +3,7 @@
 .servicios {
     padding: 80px var(--spacing-lg);
     text-align: center;
-    background: var(--bg-white);
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
     position: relative;
 }
 
@@ -85,7 +85,10 @@
     margin-bottom: var(--spacing-lg);
     display: block;
     filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+    
 }
+
+
 
 /* ===== TÍTULOS Y TEXTO ===== */
 .card h3 {
@@ -138,6 +141,20 @@
 }
 
 /* ===== COLORES ESPECÍFICOS DE TARJETAS ===== */
+.card-asesoria{
+    background: linear-gradient(135deg, #d46464 0%, #c25353 100%);
+    border-color: rgba(178, 197, 229, 0.3);
+}
+
+.card-asesoria button {
+    background: linear-gradient(135deg, #f6d44a 0%, #feb326 100%);
+    color: var(--text-white);
+}
+
+.card-asesoria button:hover {
+    background: linear-gradient(135deg, #feb326 0%, #f6d44a 100%);
+}
+
 .card-contenido {
     background: linear-gradient(135deg, #b2c5e5 0%, #9bb7dd 100%);
     border-color: rgba(178, 197, 229, 0.3);
@@ -210,6 +227,10 @@
     text-align: center;
     color: var(--text-white);
     position: relative;
+}
+
+.modal-header.asesoria {
+    background: linear-gradient(135deg, #d46464 0%, #b13131 100%);
 }
 
 .modal-header.contenido {
